@@ -4,6 +4,9 @@
 
 **Que se passe-t-il quand le joueur quitte la pièce ?** Une fuite continue, un message arrive trop tard, un équipage doit décider avec les informations dont il dispose. Ces projets explorent ce qui rend ces conséquences crédibles.
 
+**Forks publics de l’organisation**  
+[Le-vaisseau](https://github.com/Game-generation/Le-vaisseau) · [nimGen_pyGen](https://github.com/Game-generation/nimGen_pyGen) · [noyau-universel](https://github.com/Game-generation/noyau-universel) · [LeGerme](https://github.com/Game-generation/LeGerme)
+
 | Point de départ | À explorer |
 | --- | --- |
 | [LeGerme](https://github.com/Game-generation/.github/blob/main/PLAYTEST.md) | Construire une station en 2155 avec des rapports de chantier en retard. [Ouvrir le prototype](https://github.com/ThomasValbret/LeGerme/tree/lh-germes-playtest-01). |
@@ -18,4 +21,4 @@ Rejouer les mêmes décisions à partir du même état initial, une fois en obse
 
 *Simulation projects and playable experiments. Most design notes are in French.*
 
-[Guide des forks et des contributions](https://github.com/Game-generation/.github/blob/main/GUIDE.md) · [Profil et autres projets](https://github.com/ThomasValbret) · Les liens ci-dessus mènent aux dépôts d’origine.
+[Guide des forks et des contributions](https://github.com/Game-generation/.github/blob/main/GUIDE.md) · [Profil et autres projets](https://github.com/ThomasValbret) · Le tableau renvoie aux projets sources.
