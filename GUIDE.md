@@ -6,6 +6,9 @@
 | [ThomasValbret/nimGen_pyGen](https://github.com/ThomasValbret/nimGen_pyGen) | [Game-generation/nimGen_pyGen](https://github.com/Game-generation/nimGen_pyGen) |
 | [ThomasValbret/noyau-universel](https://github.com/ThomasValbret/noyau-universel) | [Game-generation/noyau-universel](https://github.com/Game-generation/noyau-universel) |
 | [ThomasValbret/LeGerme](https://github.com/ThomasValbret/LeGerme) | [Game-generation/LeGerme](https://github.com/Game-generation/LeGerme) |
+| [ThomasValbret/Talevyr](https://github.com/ThomasValbret/Talevyr) | [Game-generation/Talevyr](https://github.com/Game-generation/Talevyr) |
+
+[Comparer les branches sans modifier le code](https://github.com/ForgeandCraps/.github/blob/main/BRANCHES.md)
 
 Un fork conserve un instantané. Vérifier la branche de départ dans la demande de fusion d’origine. Pour `main`, utiliser **Sync fork → Update branch** si GitHub propose une avance simple. En cas de divergence, conserver les deux historiques et examiner les écarts.
 

@@ -5,7 +5,7 @@
 **Que se passe-t-il quand le joueur quitte la pièce ?** Une fuite continue, un message arrive trop tard, un équipage doit décider avec les informations dont il dispose. Ces projets explorent ce qui rend ces conséquences crédibles.
 
 **Forks publics de l’organisation**  
-[Le-vaisseau](https://github.com/Game-generation/Le-vaisseau) · [nimGen_pyGen](https://github.com/Game-generation/nimGen_pyGen) · [noyau-universel](https://github.com/Game-generation/noyau-universel) · [LeGerme](https://github.com/Game-generation/LeGerme)
+[Le-vaisseau](https://github.com/Game-generation/Le-vaisseau) · [nimGen_pyGen](https://github.com/Game-generation/nimGen_pyGen) · [noyau-universel](https://github.com/Game-generation/noyau-universel) · [LeGerme](https://github.com/Game-generation/LeGerme) · [Talevyr](https://github.com/Game-generation/Talevyr)
 
 | Point de départ | À explorer |
 | --- | --- |
